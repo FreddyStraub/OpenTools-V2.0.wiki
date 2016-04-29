@@ -44,4 +44,4 @@ Zusätzlich hat man die Möglichkeit direkt eine Verknüpfung der Toolgruppe auf
 
 Nach dem hinzufügen der Elemente reicht ein einfacher Klick auf **_Fertig_** und die Toolgruppe wird erstellt und landet in auf dem Hauptfenster.
 
-![OpenTools V2.0](https://cloud.githubusercontent.com/assets/17944543/14923838/d4a244f0-0e3f-11e6-83d3-6a1f0d9800a5.png)# OpenTools V2.0 Wiki!
+![OpenTools V2.0](https://cloud.githubusercontent.com/assets/17944543/14923838/d4a244f0-0e3f-11e6-83d3-6a1f0d9800a5.png)
