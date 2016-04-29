@@ -54,3 +54,10 @@ Das _**Bearbeiten**_ ist genau so wie das erstellen, nur das du eine Vorhandene 
 Das _**Löschen**_ ist genauso einfach. Du wällst die Toolgruppe aus die du Löschen möchtest und klickst dann auf löschen.
 
 ###Autostart & Autostartgruppe
+
+OpenTools V2.0 hat noch ein weiters schönes Feature. Wenn du nämlich in den Einstellungen _Autostart_ aktiviert hast, hast du die Möglichkeit eine Autostartgruppe festzulegen, welche dann beim Start von Windows gestartet wird.
+Das geht ganz einfach indem du: Die Toolgruppe auswählst die du als Autostartgruppe festlgen möchtest und dann im Kontextmenü(Rechtklick) _**Als Autostartgruppe festlegen**_ drückst. 
+Jetzt wird diese Gruppe jedesmal ausgeführt sobald Windows gestartet wird.
+
+### Einstellungen
+
