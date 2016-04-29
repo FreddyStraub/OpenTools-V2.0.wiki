@@ -24,3 +24,8 @@ Version 2.0 bietet nun die Möglichkeit Desktopverknüpfungen von Toolgruppen zu
 
 Version 2.0 hat einen sehr GROßEN Unterschied im Gegensatz zu Version 1.0, denn ab jetzt werden die Elemente nicht einfach nur gestartet sondern man kann beim erstellen der Toolgruppe festlegen an welcher Stelle und in welcher Größe das Fenster aufgehen soll.
 
+### Download & Installation
+
+Der Download sowie die Installation sind ziemlich einfach. Das Einzigste was du tun musst ist die Zip-Datei herunterzuladen, in einem Ordner entpacken und die OpenToolsV2.0.exe ausführen.
+
+Zip-Datei Download: **Link kommt bald**
