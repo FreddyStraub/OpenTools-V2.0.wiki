@@ -49,6 +49,8 @@ Nach dem hinzufügen der Elemente reicht ein einfacher Klick auf **_Fertig_** un
 
 Und das wars auch schon. Wenn du jetzt die Toolgruppe auswählst und doppelt klickst wird der Inhalt gestartet.
 
-Das Bearbeiten ist genau so wie das erstellen, nur das du eine Vorhandene 
+Das Bearbeiten ist genau so wie das erstellen, nur das du eine Vorhandene Toolgruppe auswählen und dann auf bearbeiten klicken musst.
 
-###
+Das Löschen ist genauso einfach. Du wällst die Toolgruppe aus die du Löschen möchtest und klickst dann auf löschen.
+
+###Autostart & Autostartgruppe
