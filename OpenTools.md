@@ -29,3 +29,8 @@ Version 2.0 hat einen sehr GROßEN Unterschied im Gegensatz zu Version 1.0, denn
 Der Download sowie die Installation sind ziemlich einfach. Das Einzigste was du tun musst ist die Zip-Datei herunterzuladen, in einem Ordner entpacken und die OpenToolsV2.0.exe ausführen.
 
 Zip-Datei Download: **Link kommt bald**
+
+### Funktionen
+
+Wie OpenTools funktioniert hab ich ja zuvor schon erwähnt. Man kann sich Toolgruppen erstellen und dort Dateien/Programme, Ordner und Internetseiten hinzufügen
+
