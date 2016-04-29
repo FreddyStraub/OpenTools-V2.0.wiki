@@ -17,7 +17,7 @@ Mal davon abgesehen das ich Version 2.0 komplett neu geschrieben habe und es des
 
 Version 2.0 bietet nun die Möglichkeit Desktopverknüpfungen von Toolgruppen zu erstellen. Somit reicht ein einfacher Klick auf die Verknüpfung und die Toolgruppe startet. Diese Verknüpfung kann man dann auch nach belieben verschieben.
 
-**2. Position & Grüße**
+**2. Position & Größe**
 
 Version 2.0 hat einen sehr GROßEN Unterschied im Gegensatz zu Version 1.0, denn ab jetzt werden die Elemente nicht einfach nur gestartet sondern man kann beim erstellen der Toolgruppe festlegen an welcher Stelle und in welcher Größe das Fenster aufgehen soll.
 
