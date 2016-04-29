@@ -61,3 +61,4 @@ Jetzt wird diese Gruppe jedesmal ausgeführt sobald Windows gestartet wird.
 
 ### Einstellungen
 
+![OpenTools V2.0 - Einstellungen](https://cloud.githubusercontent.com/assets/17944543/14924716/23a93cc6-0e44-11e6-9595-0cd64dddba01.png)
