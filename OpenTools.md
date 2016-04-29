@@ -62,3 +62,17 @@ Jetzt wird diese Gruppe jedesmal ausgeführt sobald Windows gestartet wird.
 ### Einstellungen
 
 ![OpenTools V2.0 - Einstellungen](https://cloud.githubusercontent.com/assets/17944543/14924716/23a93cc6-0e44-11e6-9595-0cd64dddba01.png)
+
+Es gibt Drei Einstellungsmöglichkeiten.
+
+**1. Speicherort**
+
+Hier kannst du den Ordner auswählen, indem die Toolgruppen erstellt werden(Dabei wird ein OpenTools V2.0 Ordner erstellt).
+
+**2. Hotkey**
+
+Hier hast du die Möglichkeit dir einen Hotkey festzulegen, der OpenTools maximiert, wenn es minimiert ist.
+
+**3. Autostart**
+
+Hier kannst du einstellen ob OpenTools V2.0 bei start von Windows gestartet werden soll. Diese Einstellung muss eingestellt sein, wenn du die Autostartgruppe nutzen möchtest.
