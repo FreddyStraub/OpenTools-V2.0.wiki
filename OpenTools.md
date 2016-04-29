@@ -38,7 +38,7 @@ Wie OpenTools funktioniert hab ich ja zuvor schon erwähnt. Man kann sich Toolgr
 Nun hat man mehrer Möglichkeiten Elemente zu der Toolgruppe hinzufügen. Man kann einerseits über das Kontetxmenu(Rechtklick) oder über die Buttons, Elemente hinzufügen.
 Eine weiter Möglichkeit ist ganz einfach Drag&Drop. Markiere dazu die Datein im Explorer die der Toolgruppe hinzufügen möchtest und zieh sie in die passene Listbox.
 
-_**Achte beim Hinzufügen von Elementen darauf, dass du z.B. die Ordner nicht ausversehen bei den Dateien ablegst. Das könnte nämlich zu Fehlern bei positionieren führen.**_
+_**Achte beim Hinzufügen von Elementen darauf, dass du z.B. die Ordner nicht ausversehen bei den Dateien ablegst. Das könnte nämlich zu Fehlern beim positionieren führen.**_
 
 Zusätzlich hat man die Möglichkeit direkt eine Verknüpfung der Toolgruppe auf dem Desktop zu erstellen.
 
