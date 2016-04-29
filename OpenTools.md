@@ -31,6 +31,7 @@ Zip-Datei Download: **Link kommt bald**
 ### Grund Funktionen
 
 Wie OpenTools funktioniert hab ich ja zuvor schon erwähnt. Man kann sich Toolgruppen erstellen und dort Dateien/Programme, Ordner und Internetseiten hinzufügen.
+Durch das klicken auf **_Neu_** kann man nun eine neue Toolgruppe erstellen.
 
 
 ![OpenToolsV2.0 - Toolgruppe erstellen](https://cloud.githubusercontent.com/assets/17944543/14923549/1e1f2046-0e3e-11e6-82a1-aaefbe12b63c.png)
