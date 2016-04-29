@@ -6,5 +6,6 @@ In diesem Wiki findest du alle Informationen die du über das Tool OpenToolsV2.0
 
 ### Was ist OpenTools?
 
+OpenTools ist ein Tool welches dir das Organisieren deiner Fenster, Programme, Ordner und Internetseiten erleichtern soll. Mit OpenTools hast du die Möglichkeit sogenannte Toolgruppen zu erstellen. Diese Toolgruppen bestehen aus den DREI Elementen:>  Progeramme/Dateien, Ordner und Internetseiten.
 
 
