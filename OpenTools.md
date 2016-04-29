@@ -1,4 +1,4 @@
-# OpenTools V2.0 Wiki!
+![OpenTools V2.0](https://cloud.githubusercontent.com/assets/17944543/14923838/d4a244f0-0e3f-11e6-83d3-6a1f0d9800a5.png)# OpenTools V2.0 Wiki!
 
 ### Herzlichen Wilkommen in dem Open Tools V2.0 Wiki!
 
@@ -34,14 +34,14 @@ Zip-Datei Download: **Link kommt bald**
 
 Wie OpenTools funktioniert hab ich ja zuvor schon erwähnt. Man kann sich Toolgruppen erstellen und dort Dateien/Programme, Ordner und Internetseiten hinzufügen.
 
-
-![OpenToolsV2.0 - Toolgruppe erstellen](https://cloud.githubusercontent.com/assets/17944543/14923549/1e1f2046-0e3e-11e6-82a1-aaefbe12b63c.png)
-
 Nun hat man mehrer Möglichkeiten Elemente zu der Toolgruppe hinzufügen. Man kann einerseits über das Kontetxmenu(Rechtklick) oder über die Buttons, Elemente hinzufügen.
 Eine weiter Möglichkeit ist ganz einfach Drag&Drop. Markiere dazu die Datein im Explorer die der Toolgruppe hinzufügen möchtest und zieh sie in die passene Listbox.
 
 _**Achte beim Hinzufügen von Elementen darauf, dass du z.B. die Ordner nicht ausversehen bei den Dateien ablegst. Das könnte nämlich zu Fehlern bei positionieren führen.**_
 
+Zusätzlich hat man die Möglichkeit direkt eine Verknüpfung der Toolgruppe auf dem Desktop zu erstellen.
+
 Nach dem hinzufügen der Elemente reicht ein einfacher Klick auf **_Fertig_** und die Toolgruppe wird erstellt und landet in auf dem Hauptfenster.
 
-Zusätzlich hat man die Möglichkeit direkt eine Verknüpfung der Toolgruppe auf dem Desktop zu erstellen.
+
+![OpenToolsV2.0 - Toolgruppe erstellen](https://cloud.githubusercontent.com/assets/17944543/14923549/1e1f2046-0e3e-11e6-82a1-aaefbe12b63c.png)
