@@ -28,7 +28,7 @@ Der Download sowie die Installation sind ziemlich einfach. Das Einzigste was du 
 
 Zip-Datei Download: **Link kommt bald**
 
-### Funktionen
+### Grund Funktionen
 
 Wie OpenTools funktioniert hab ich ja zuvor schon erwähnt. Man kann sich Toolgruppen erstellen und dort Dateien/Programme, Ordner und Internetseiten hinzufügen.
 
@@ -45,3 +45,6 @@ Zusätzlich hat man die Möglichkeit direkt eine Verknüpfung der Toolgruppe auf
 Nach dem hinzufügen der Elemente reicht ein einfacher Klick auf **_Fertig_** und die Toolgruppe wird erstellt und landet in auf dem Hauptfenster.
 
 ![OpenTools V2.0](https://cloud.githubusercontent.com/assets/17944543/14923838/d4a244f0-0e3f-11e6-83d3-6a1f0d9800a5.png)
+
+
+Und das wars schon. Wenn du jetzt die Toolgruppe auswählst und doppelt klickst wird der Inhalt gestartet.
