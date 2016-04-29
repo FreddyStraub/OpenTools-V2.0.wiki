@@ -44,7 +44,7 @@ _**Achte beim Hinzufügen von Elementen darauf, dass du z.B. die Ordner nicht au
 
 Zusätzlich hat man die Möglichkeit direkt eine Verknüpfung der Toolgruppe auf dem Desktop zu erstellen.
 
-Nach dem hinzufügen der Elemente reicht ein einfacher Klick auf **_Fertig_** und die Toolgruppe wird erstellt und landet in auf dem Hauptfenster.
+Nach dem hinzufügen der Elemente reicht ein einfacher Klick auf **_Fertig_** und die Toolgruppe wird erstellt und landet auf dem Hauptfenster.
 
 ![OpenTools V2.0](https://cloud.githubusercontent.com/assets/17944543/14923838/d4a244f0-0e3f-11e6-83d3-6a1f0d9800a5.png)
 
