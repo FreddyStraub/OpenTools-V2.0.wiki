@@ -11,4 +11,9 @@ Nachdem erstellen reicht dann ein einfacher Doppelklick auf die Toolgruppe und a
 
 ### OpenTools V1.0 u. V2.0? Wo is der Unterschied
 
+Mal davon abgesehen das ich Version 2.0 komplett neu geschrieben habe und es deshalb auch effizienter ist gibt es 2 wirkliche wichtige Änderungen im Vergleich zu V1.0
+
+**1. Verknüpfungen**
+Version 2.0 bietet nun die Möglichkeit Desktopverknüpfungen von Toolgruppen zu erstellen. Somit reicht ein einfacher Klick auf die Verknüpfung und die Toolgruppe startet.
+
 
