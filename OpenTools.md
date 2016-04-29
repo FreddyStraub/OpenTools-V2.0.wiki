@@ -42,6 +42,6 @@ Eine weiter Möglichkeit ist ganz einfach Drag&Drop. Markiere dazu die Datein im
 
 _**Achte beim Hinzufügen von Elementen darauf, dass du z.B. die Ordner nicht ausversehen bei den Dateien ablegst. Das könnte nämlich zu Fehlern bei positionieren führen.**_
 
-Nach dem hinzufügen der Elemente reicht ein einfacher Klick auf _Fertig_ und die Toolgruppe wird erstellt und landet in auf dem Hauptfenster.
+Nach dem hinzufügen der Elemente reicht ein einfacher Klick auf **_Fertig_** und die Toolgruppe wird erstellt und landet in auf dem Hauptfenster.
 
 Zusätzlich hat man die Möglichkeit direkt eine Verknüpfung der Toolgruppe auf dem Desktop zu erstellen.
