@@ -42,7 +42,7 @@ Eine weiter Möglichkeit ist ganz einfach Drag&Drop. Markiere dazu die Datein im
 
 _**Achte beim Hinzufügen von Elementen darauf, dass du z.B. die Ordner nicht ausversehen bei den Dateien ablegst. Das könnte nämlich zu Fehlern beim positionieren führen.**_
 
-Zusätzlich hat man die Möglichkeit direkt eine [Verknüpfung](https://github.com/FreddyStraub/OpenTools-V2.0/wiki/OpenTools#opentools-v10-u-v20-wo-is-der-unterschied)der Toolgruppe auf dem Desktop zu erstellen.
+Zusätzlich hat man die Möglichkeit direkt eine [Verknüpfung](https://github.com/FreddyStraub/OpenTools-V2.0/wiki/OpenTools#opentools-v10-u-v20-wo-is-der-unterschied) der Toolgruppe auf dem Desktop zu erstellen.
 
 Nach dem hinzufügen der Elemente reicht ein einfacher Klick auf **_Fertig_** und die Toolgruppe wird erstellt und landet auf dem Hauptfenster.
 
