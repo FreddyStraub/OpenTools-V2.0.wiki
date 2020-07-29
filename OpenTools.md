@@ -26,7 +26,7 @@ Version 2.0 hat einen sehr GROßEN Unterschied im Gegensatz zu Version 1.0, denn
 
 Der Download sowie die Installation sind ziemlich einfach. Das Einzigste was du tun musst ist die Zip-Datei herunterzuladen, in einem Ordner entpacken und die OpenToolsV2.0.exe ausführen.
 
-Zip-Datei Download: **Link kommt bald**
+Zip-Datei Download: http://www.mediafire.com/file/1quzmvgxu0evjed/Open_Tools_V2.0_SETUP.exe/file
 
 ### Grund Funktionen
 
